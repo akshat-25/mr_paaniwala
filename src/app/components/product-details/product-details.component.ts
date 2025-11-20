@@ -84,6 +84,114 @@ export class ProductDetailsComponent implements OnInit {
           'luxury-model-white-1.JPG',
           'luxury-model-white-2.JPG',
         ]
+      },
+      {
+        id: 7,
+        name: 'Aqua Innovica Model - Black',
+        description: 'Aqua Innova offers an advanced 7-stage purification system crafted for families seeking superior water quality and mineral balance. It integrates RO, UV, and UF technologies to ensure deep purification from all types of water sources, while copper infusion and alkaline enhancement improve taste and support overall wellness. This combination delivers clean, mineral-rich, and pH-balanced drinking water. Aqua Innova is built for long-term performance and reliability, supported by a 1-year warranty.',
+        price: 93.99,
+        imageUrl: 'aqua-innovica-black-4.png',
+        additionalImages: [
+          'aqua-innovica-black-1.JPG',
+          'aqua-innovica-black-2.JPG',
+          'aqua-innovica-black-3.JPG'
+        ]
+      },
+      {
+        id: 8,
+        name: 'Aqua Innovica Model - Blue',
+        description: 'Aqua Innova offers an advanced 7-stage purification system crafted for families seeking superior water quality and mineral balance. It integrates RO, UV, and UF technologies to ensure deep purification from all types of water sources, while copper infusion and alkaline enhancement improve taste and support overall wellness. This combination delivers clean, mineral-rich, and pH-balanced drinking water. Aqua Innova is built for long-term performance and reliability, supported by a 1-year warranty.',
+        price: 93.99,
+        imageUrl: 'aqua-innovica-blue-4.png',
+        additionalImages: [
+          'aqua-innovica-blue-1.JPG',
+          'aqua-innovica-blue-2.JPG',
+          'aqua-innovica-blue-3.JPG'
+        ]
+      },
+      {
+        id: 9,
+        name: 'Aqua Innovica Model - Grey',
+        description: 'Aqua Innova offers an advanced 7-stage purification system crafted for families seeking superior water quality and mineral balance. It integrates RO, UV, and UF technologies to ensure deep purification from all types of water sources, while copper infusion and alkaline enhancement improve taste and support overall wellness. This combination delivers clean, mineral-rich, and pH-balanced drinking water. Aqua Innova is built for long-term performance and reliability, supported by a 1-year warranty.',
+        price: 93.99,
+        imageUrl: 'aqua-innovica-grey-4.png',
+        additionalImages: [
+          'aqua-innovica-grey-1.JPG',
+          'aqua-innovica-grey-2.JPG',
+          'aqua-innovica-grey-3.JPG'
+        ]
+      },
+      {
+        id: 10,
+        name: 'Aroma Model - Black',
+        description: 'The Aroma purifier provides a perfect blend of safety, purity, and taste through its efficient 5-stage purification process. With RO and UV protection, it removes dissolved impurities, bacteria, and viruses, making the water safe for daily consumption. The alkaline filter elevates the pH level, improving taste and promoting better hydration. Compact, stylish, and efficient, Aroma is ideal for everyday household use and comes with a 1-year warranty.',
+        price: 93.99,
+        imageUrl: 'aroma-black-4.png',
+        additionalImages: [
+          'aroma-black-1.JPG',
+          'aroma-black-2.JPG',
+          'aroma-black-3.JPG',
+        ]
+      },
+      {
+        id: 11,
+        name: 'Aroma Model - Copper',
+        description: 'The Aroma purifier provides a perfect blend of safety, purity, and taste through its efficient 5-stage purification process. With RO and UV protection, it removes dissolved impurities, bacteria, and viruses, making the water safe for daily consumption. The alkaline filter elevates the pH level, improving taste and promoting better hydration. Compact, stylish, and efficient, Aroma is ideal for everyday household use and comes with a 1-year warranty.',
+        price: 93.99,
+        imageUrl: 'aroma-copper-4.png',
+        additionalImages: [
+          'aroma-copper-1.JPG',
+          'aroma-copper-2.JPG',
+          'aroma-copper-3.JPG',
+        ]
+      },
+      {
+        id: 12,
+        name: 'Genuis Model - White',
+        description: 'The Genius model is designed for those who want the highest level of purification and mineral enhancement. Its robust 7-stage system includes RO, UV, and UF purification combined with copper, alkaline, and zinc enrichment for a complete water-wellness solution. It not only ensures thorough purification but also replenishes essential minerals that support immunity and hydration. Built to handle high TDS levels and demanding water conditions, the Genius purifier delivers exceptional quality and is backed by a 1-year warranty.',
+        price: 93.99,
+        imageUrl: 'genuis-white-4.png',
+        additionalImages: [
+          'genius-white-1.JPG',
+          'genius-white-2.JPG',
+          'genius-white-3.JPG',
+        ]
+      },
+      {
+        id: 13,
+        name: 'Genuis Model - Black',
+        description: 'The Genius model is designed for those who want the highest level of purification and mineral enhancement. Its robust 7-stage system includes RO, UV, and UF purification combined with copper, alkaline, and zinc enrichment for a complete water-wellness solution. It not only ensures thorough purification but also replenishes essential minerals that support immunity and hydration. Built to handle high TDS levels and demanding water conditions, the Genius purifier delivers exceptional quality and is backed by a 1-year warranty.',
+        price: 93.99,
+        imageUrl: 'genius-black-4.png',
+        additionalImages: [
+          'genius-black-1.JPG',
+          'genius-black-2.JPG',
+          'genius-black-3.JPG',
+        ]
+      },
+      {
+        id: 14,
+        name: 'Olix Model - White',
+        description: 'Olix is a dependable 5-stage water purifier designed to provide clean, safe, and copper-enhanced drinking water. Its combination of RO and UV filtration effectively removes contaminants, ensuring complete protection from impurities and harmful microorganisms. The added copper infusion provides natural health benefits and improves overall water quality. With its compact design and strong performance, Olix is well-suited for household use and includes a 1-year warranty.',
+        price: 93.99,
+        imageUrl: 'olix-white-4.png',
+        additionalImages: [
+          'olix-white-1.JPG',
+          'olix-white-2.JPG',
+          'olix-white-3.JPG',
+        ]
+      },
+      {
+        id: 15,
+        name: 'Olix Model - Blue',
+        description: 'Olix is a dependable 5-stage water purifier designed to provide clean, safe, and copper-enhanced drinking water. Its combination of RO and UV filtration effectively removes contaminants, ensuring complete protection from impurities and harmful microorganisms. The added copper infusion provides natural health benefits and improves overall water quality. With its compact design and strong performance, Olix is well-suited for household use and includes a 1-year warranty.',
+        price: 93.99,
+        imageUrl: 'olix-blue-4.png',
+        additionalImages: [
+          'olix-blue-1.JPG',
+          'olix-blue-2.JPG',
+          'olix-blue-3.JPG',
+        ]
       }
     ];
     

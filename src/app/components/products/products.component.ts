@@ -60,6 +60,69 @@ export class ProductsComponent {
       description: 'White Edition brings together premium water purification and a timeless, clean aesthetic.',
       price: 93.99,
       imageUrl: 'luxury-model-white.JPG'
+    },
+    {
+      id: 7,
+      name: 'Aqua Innovica Model - Black',
+      description: 'RO + UV + UF + Copper + Alkaline (7 Stage Purification)',
+      price: 93.99,
+      imageUrl: 'aqua-innovica-black-1.JPG'
+    },
+    {
+      id: 8,
+      name: 'Aqua Innovica Model - Blue',
+      description: 'RO + UV + UF + Copper + Alkaline (7 Stage Purification)',
+      price: 93.99,
+      imageUrl: 'aqua-innovica-blue-1.JPG'
+    },
+    {
+      id: 9,
+      name: 'Aqua Innovica Model - Grey',
+      description: 'RO + UV + UF + Copper + Alkaline (7 Stage Purification)',
+      price: 93.99,
+      imageUrl: 'aqua-innovica-grey-1.JPG'
+    },
+    {
+      id: 10,
+      name: 'Aroma Model - Black',
+      description: 'RO + UV + Alkaline (5 Stage Purification).',
+      price: 93.99,
+      imageUrl: 'aroma-black-1.JPG'
+    },
+    {
+      id: 11,
+      name: 'Aroma Model - Copper',
+      description: 'RO + UV + Alkaline (5 Stage Purification)',
+      price: 93.99,
+      imageUrl: 'aroma-copper-1.JPG'
+    },
+    {
+      id: 12,
+      name: 'Genuis Model - White',
+      description: 'RO + UV + UF + Copper + Alkaline + Zinc (7 Stage Purification)',
+      price: 93.99,
+      imageUrl: 'genius-white-1.JPG'
+    },
+    {
+      id: 13,
+      name: 'Genuis Model - Black',
+      description: 'RO + UV + UF + Copper + Alkaline + Zinc (7 Stage Purification)',
+      price: 93.99,
+      imageUrl: 'genius-black-1.JPG'
+    },
+    {
+      id: 14,
+      name: 'Olix Model - White',
+      description: 'RO + UV + Copper (5 Stage Purification)',
+      price: 93.99,
+      imageUrl: 'olix-white-1.JPG'
+    },
+    {
+      id: 15,
+      name: 'Olix Model - Blue',
+      description: 'RO + UV + Copper (5 Stage Purification)',
+      price: 93.99,
+      imageUrl: 'olix-blue-1.JPG'
     }
   ];
 
